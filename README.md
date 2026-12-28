@@ -1,4 +1,4 @@
-# TR 20x2 Worm Gear (z=40) – Lathe Position Sensor
+# TR 20x2 Worm Gear (z=40) for a Lathe Position Sensor
 
 A 3D-printed 40-tooth worm gear designed to mesh directly with a steel **TR 20x2 trapezoidal leadscrew** on a lathe (carriage / cross-slide feed).
 
@@ -22,8 +22,8 @@ This gear is part of a position-tracking setup for the lathes tool post carriage
 
 ## CAD Design (Fusion 360)
 Modeled in **Autodesk Fusion 360** using the actual TR 20x2 thread profile as a virtual cutting tool:
-1. Base blank created via **Revolve** (Ø 10 mm bore, concave outer throat with R 10.15 mm).
-2. Temporary **TR 20x2** cylinder (*Modeled* thread, ISO Metric Trapezoidal Threads, class 7e) positioned horizontally at a center distance of 22.35 mm.
+1. Base blank created using **Revolve** (Ø 10 mm bore).
+2. Temporary **TR 20x2** cylinder (*Modeled* thread, ISO Metric Trapezoidal Threads) positioned horizontally at a center distance of 22.35 mm.
 3. Duplicated with a **Circular Pattern (40x, Bodies)** around the gear axis and subtracted in a single **Combine → Cut** operation.
 
 ![Fusion 360 CAD model](docs/3dmodel.jpeg)
